@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>調理補助スタッフ募集｜SAILS OKINAWA</title>
-<meta name="description" content="SAILS OKINAWA（Integrity Base合同会社）の調理補助スタッフ（アルバイト・時給1,100円）募集ページです。合宿帯同、アスリートへの作り置き、POKE58、キッチンカー出店の調理補助をお願いします。">
+<meta name="description" content="SAILS OKINAWA（Integrity Base合同会社）の調理補助スタッフ（アルバイト・在学生：時給1,100円、卒業生：時給1,200円〜）募集ページです。スポーツ合宿帯同、アスリートへの作り置き、POKE58、キッチンカー出店の調理補助をお願いします。">
 <meta name="robots" content="noindex">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -34,10 +34,13 @@ h1 span{color:var(--gold)}
 .card{background:#fff;border-radius:.75rem;border:1px solid var(--g1);box-shadow:0 1px 2px rgba(0,0,0,.05)}
 .facts{padding:.75rem 1rem;margin-bottom:1.5rem}
 .facts div{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.5rem 0}
+.facts .wagefact{align-items:flex-start}
 .facts div+div{border-top:1px solid var(--g1)}
 .facts b{font-size:12px;color:var(--g5);font-weight:700;flex:none}
 .facts span{font-size:14px;font-weight:900;text-align:right}
-.facts .wage{font-size:22px;color:var(--gold)}
+.facts .wageblock{display:flex;flex-direction:column;align-items:flex-end;gap:.15rem}
+.facts .wage{font-size:16px;color:var(--gold);line-height:1.35}
+.facts .wagenote{font-size:11px;font-weight:700;color:var(--g5);line-height:1.4}
 .linebtn{display:flex;align-items:center;justify-content:center;gap:.75rem;width:100%;padding:1rem 1.5rem;border-radius:1rem;color:#fff;font-weight:900;font-size:15px;background:var(--line);box-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);transition:transform .15s}
 .linebtn:active{transform:scale(.95)}
 .linebtn img{width:24px;height:24px;flex:none}
@@ -50,6 +53,8 @@ h2{font-size:20px;font-weight:900;line-height:1.25;margin-bottom:1.5rem}
 p.tx{font-size:14px;color:var(--g7);line-height:1.625}
 p.tx+p.tx{margin-top:.75rem}
 .small{font-size:13px;color:var(--g6);line-height:1.625}
+.timeline p,.wagebox .small{text-wrap:pretty}
+.mbr{display:none}
 .photo{border-radius:1rem;overflow:hidden;margin:1.5rem 0}
 .photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .timeline{background:#fff;border-radius:1rem;padding:1.25rem;border:1px solid var(--g1);box-shadow:0 1px 2px rgba(0,0,0,.05)}
@@ -78,7 +83,10 @@ h3.sub{font-size:15px;font-weight:900;margin:1.75rem 0 .75rem}
 h3.sub small{font-size:12px;font-weight:700;color:var(--g5);margin-left:.375rem}
 .wagebox{padding:1.25rem;text-align:center}
 .wagebox .k{font-size:13px;font-weight:700;color:var(--g5)}
-.wagebox .v{font-size:34px;font-weight:900;color:var(--gold);line-height:1.2;margin:.25rem 0}
+.wagebox .v{font-size:22px;font-weight:900;color:var(--gold);line-height:1.35;margin:.35rem 0 0}
+.wagebox .v+.v{margin-top:.15rem}
+.wagebox .wagenote{font-size:12px;font-weight:700;color:var(--g5);margin:.35rem 0 .5rem}
+.wagebox .small{margin-top:.5rem}
 .links{display:grid;gap:.75rem}
 .links a{display:flex;justify-content:space-between;align-items:center;padding:1rem;font-size:14px;font-weight:900}
 .links a small{display:block;font-size:12px;font-weight:400;color:var(--g5)}
@@ -96,6 +104,7 @@ h3.sub small{font-size:12px;font-weight:700;color:var(--g5);margin-left:.375rem}
 footer{padding:1.5rem 1.25rem;text-align:center;border-top:1px solid var(--g1)}
 footer img{height:2rem;width:auto;margin:0 auto;opacity:.85}
 footer p{font-size:11px;color:var(--g5);margin-top:.5rem}
+@media(max-width:480px){.mbr{display:block}}
 @media(min-width:640px){h1{font-size:34px}}
 </style>
 </head>
@@ -118,7 +127,7 @@ footer p{font-size:11px;color:var(--g5);margin-top:.5rem}
         <p class="em">やる気次第で、自分でレシピを考えて作り、提供するところまで目指せます。</p>
       </div>
       <div class="card facts">
-        <div><b>雇用形態・給与</b><span>アルバイト　<span class="wage">時給1,100円</span></span></div>
+        <div class="wagefact"><b>雇用形態・給与</b><span class="wageblock"><span>アルバイト</span><span class="wage">在学生：時給 1,100円</span><span class="wage">卒業生：時給 1,200円〜</span><span class="wagenote">経験・能力に応じて優遇</span></span></div>
         <div><b>おもな勤務地</b><span>浦添市仲西 ほか</span></div>
         <div><b>対象</b><span>調理師専門学校の在学生・卒業生</span></div>
       </div>
@@ -137,7 +146,7 @@ footer p{font-size:11px;color:var(--g5);margin-top:.5rem}
       <div class="timeline">
         <ol>
           <li><span class="n">1</span><h3>はじめは下処理から</h3><p>食材の下処理や仕込みなど、調理補助から始めていただきます。</p></li>
-          <li><span class="n">2</span><h3>体験勤務のあとで一緒に相談</h3><p>数回の体験勤務（時給1,100円）を経てから、担当する仕事や勤務頻度を一緒に考えます。</p></li>
+          <li><span class="n">2</span><h3>体験勤務のあとで一緒に相談</h3><p>数回の体験勤務（通常どおり時給）<br class="mbr">を経てから、担当する仕事や勤務頻度を一緒に考えます。</p></li>
           <li><span class="n">3</span><h3>やる気次第でレシピづくりまで</h3><p>経験を重ねれば、やる気次第で、ご自身でレシピを考えて作り、提供するところまで目指せます。</p></li>
         </ol>
       </div>
@@ -153,7 +162,7 @@ footer p{font-size:11px;color:var(--g5);margin-top:.5rem}
       <div class="jobs">
         <article class="card job">
           <div class="ph"><img src="img/camp.jpg" alt="合宿先のビュッフェで選手がビビンバを盛り付ける様子" loading="lazy"></div>
-          <div class="bd"><h3>合宿帯同</h3><div class="where">勤務地：うるま市浜比嘉島が中心、ほか県内各地</div><p>スポーツチームの合宿先での食事づくり</p></div>
+          <div class="bd"><h3>スポーツ合宿帯同</h3><div class="where">勤務地：うるま市浜比嘉島が中心、ほか県内各地</div><p>スポーツチームの合宿先での食事づくり</p></div>
         </article>
         <article class="card job">
           <div class="ph"><img src="img/bento.jpg" alt="選手向けの作り置きのおかず" loading="lazy"><span class="badge">現在Bリーグ選手2名、ユース選手2名</span></div>
@@ -179,8 +188,10 @@ footer p{font-size:11px;color:var(--g5);margin-top:.5rem}
       <h2>雇用形態・給与</h2>
       <div class="card wagebox">
         <div class="k">アルバイト</div>
-        <div class="v">時給1,100円</div>
-        <p class="small">体験勤務（数回）も時給1,100円をお支払いします。</p>
+        <p class="v">在学生：時給 1,100円</p>
+        <p class="v">卒業生：時給 1,200円〜</p>
+        <p class="wagenote">（経験・能力に応じて優遇）</p>
+        <p class="small">体験勤務（数回）も通常どおり<br class="mbr">時給をお支払いします。</p>
       </div>
       <p class="small" style="margin-top:1rem">※現在、正社員の募集は行っておりません。</p>
     </div>
@@ -231,7 +242,7 @@ footer p{font-size:11px;color:var(--g5);margin-top:.5rem}
         <ol>
           <li><span class="n">1</span><h3>書類選考</h3><p>履歴書・志望動機・自己PRをもとに選考します。</p></li>
           <li><span class="n">2</span><h3>面談</h3><p>これまでの経験や希望する働き方、勤務可能な日程などを伺います。</p></li>
-          <li><span class="n">3</span><h3>体験勤務（数回）</h3><p>実際の業務を通して、お互いに仕事内容や適性を確認します。※体験勤務中も時給1,100円をお支払いします。</p></li>
+          <li><span class="n">3</span><h3>体験勤務（数回）</h3><p>実際の業務を通して、お互いに仕事内容や適性を確認します。※体験勤務中も通常どおり時給をお支払いします。</p></li>
           <li><span class="n">4</span><h3>今後の働き方をご相談</h3><p>調理の習熟度やご本人の希望、当社の業務状況を踏まえ、アルバイトとしての担当業務や勤務頻度などを相談して決めます。</p></li>
         </ol>
       </div>
